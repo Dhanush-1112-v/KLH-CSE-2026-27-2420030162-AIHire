@@ -23,8 +23,6 @@ __pycache__/
 *.zip
 datasets/
 data/
-frontend/
-backend/
 database/
 Dockerfile*
 docker-compose*
